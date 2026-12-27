@@ -68,8 +68,8 @@
     <li>The developer <strong>collects no personal data</strong>. There is no account and no sign-in.</li>
     <li>Every page and the search are installed with the app and work offline. Reading never uses the network.</li>
     <li>Your bookmarks, reading plan, last page and settings are stored <strong>only in the app&rsquo;s private storage on your device</strong>.</li>
-    <li>The app has <strong>no internet permission</strong>, so it cannot send anything over the network.</li>
-    <li>It contains <strong>no advertising, analytics, crash-reporting or social SDKs</strong>.</li>
+    <li>The app contains <strong>advertising</strong> through Google AdMob: one banner at the bottom of the screen, below the buttons, never on a page of the Qur&rsquo;an. Ads are switched off until <strong>1 September 2027</strong>; until then the app does not start the advertising and consent SDKs and shows no ads.</li>
+    <li>There are <strong>no analytics, crash-reporting or social SDKs</strong> in the app.</li>
     <li>If you choose to write to us, your own email app sends the message and we receive what you put in it.</li>
   </ul>
 </section>
@@ -78,6 +78,17 @@
   <h2>2. Data we collect</h2>
   <p>The developer (<strong>TeamCoolApps</strong>) <strong>collects nothing</strong> through this app. It does not collect your name, email address, phone number, contacts, location, photos, files, searches, reading activity or usage statistics, and it has no server of its own.</p>
   <p>The only information that can reach the developer is an email you decide to send with <em>Contact us</em> (تواصل معنا): we then see your email address and what you wrote. We use it only to answer you.</p>
+  <p>Once ads are switched on (from 1 September 2027), the <strong>Google AdMob SDK</strong> in the app may collect the following to show and measure ads:</p>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Collected by</th></tr></thead>
+    <tbody>
+      <tr><td>Advertising ID and similar device identifiers</td><td>Serve personalised or non-personalised ads, limited to ads rated for everyone (G)</td><td>Google AdMob</td></tr>
+      <tr><td>Device and app information, ad interactions, diagnostics</td><td>Ad delivery, measurement and fraud prevention</td><td>Google AdMob</td></tr>
+      <tr><td>IP address (approximate location)</td><td>Ad targeting and fraud prevention</td><td>Google AdMob</td></tr>
+    </tbody>
+  </table>
+  <p>This data is handled by Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. The developer has no access to it. You can reset or delete your advertising ID in <em>Android Settings &rarr; Google &rarr; Ads</em> (or <em>Settings &rarr; Privacy &rarr; Ads</em>).</p>
+  <p>Where the law requires consent for ads (for example in the European Economic Area and the United Kingdom), Google&rsquo;s consent form is used to ask for it before any ad is requested. You can change your choice under <em>خيارات خصوصية الإعلانات</em> (Ad privacy choices) in the app&rsquo;s &#8942; menu.</p>
 </section>
 
 <section class="card">
@@ -99,10 +110,13 @@
 
 <section class="card">
   <h2>4. Permissions used</h2>
-  <p>The app asks for <strong>no runtime permissions</strong>: no location, storage, camera, microphone, contacts or notifications. It does not have the internet permission either.</p>
+  <p>The app asks for <strong>no runtime permissions</strong>: no location, storage, camera, microphone, contacts or notifications. The permissions below are normal permissions that Android grants without asking.</p>
   <table>
     <thead><tr><th>Permission</th><th>Why</th></tr></thead>
     <tbody>
+      <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Load ads through Google AdMob (from 1 September 2027). Reading and searching never use the network.</td></tr>
+      <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code></td><td>Let AdMob read the advertising ID and use Android&rsquo;s ad services (added by the AdMob SDK).</td></tr>
+      <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Added by the AdMob SDK&rsquo;s libraries. The app runs no foreground service of its own.</td></tr>
       <tr><td><code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>An internal permission of the app itself, added by Android&rsquo;s support library so that other apps cannot send it messages. It gives access to nothing on your device.</td></tr>
     </tbody>
   </table>
@@ -110,7 +124,7 @@
 
 <section class="card">
   <h2>5. Network activity and third parties</h2>
-  <p>The app makes <strong>no network requests</strong> and sends nothing to the developer or to anyone else.</p>
+  <p>The app makes <strong>no network requests of its own</strong> and sends nothing to the developer. The one exception is advertising: from 1 September 2027, <strong>Google AdMob</strong> contacts Google&rsquo;s servers to check consent and load the banner, and may collect the data listed in section 2. Before that date the app does not start it.</p>
   <p><strong>Google Play.</strong> After you have read for a while, the app may ask Google Play to show its own rating card. The card belongs to the Google Play Store app: a rating or review you submit goes to Google under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a> and is shown publicly on Google Play. The app does not know whether you rated it.</p>
   <p><strong>Copy and share.</strong> When you copy a verse, it is placed on your device&rsquo;s clipboard. When you share a verse or the app, a short text is handed to the app you pick in Android&rsquo;s share sheet. The app does not see what happens next.</p>
   <p><strong>Links.</strong> <em>Rate on Google Play</em>, <em>Contact us</em> and this privacy policy open in the Play Store, your email app or your browser. The privacy policies of those apps and websites apply there.</p>
@@ -118,7 +132,7 @@
 
 <section class="card">
   <h2>6. Children&rsquo;s privacy</h2>
-  <p>The app is a general-purpose reading app and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children, and holds no data to review or delete beyond the local data described in section 7.</p>
+  <p>The app is a general-purpose reading app and is not directed at children under 13. The developer does not knowingly collect personal information from anyone, including children, and holds no data to review or delete beyond the local data described in section 7. Ad data handled by Google AdMob (section 2) is governed by Google&rsquo;s policies.</p>
 </section>
 
 <section class="card">
@@ -133,7 +147,7 @@
 
 <section class="card">
   <h2>8. Security</h2>
-  <p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. The app never transmits your bookmarks, reading plan or settings.</p>
+  <p>Local data is protected by Android&rsquo;s app sandbox: other apps cannot read the app&rsquo;s private storage without root access. The app never transmits your bookmarks, reading plan or settings; its only network traffic is Google AdMob&rsquo;s (from 1 September 2027).</p>
 </section>
 
 <section class="card">
